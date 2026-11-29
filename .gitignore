@@ -1,5 +1,5 @@
 # Secrets / local config
-infra/.env
+#infra/.env
 infra/network.env
 
 # Python
