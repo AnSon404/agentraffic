@@ -8,6 +8,9 @@ COPY ui/agentverse /app/agentverse
 COPY ui/common /app/common
 # docs pages linked from the header's Docs menu
 COPY ui/docs /app/docs
+### Code Improvement for Project!
+COPY ui/results /app/results
+COPY ui/data /app/data
 
 RUN echo '<!DOCTYPE html>\n\
 <html lang="en">\n\
